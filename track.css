@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+  color: #333;
+}
+
+ 
+header {
+  background: #5796c4;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.track-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.track-box {
+  margin-top: 20px;
+}
+
+.track-box input {
+  padding: 12px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.track-box button {
+  padding: 12px 20px;
+  background: #fbc531;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-left: 10px;
+}
+
+.track-box button:hover {
+  background: #e1a800;
+}
+
+.result {
+  background: #fff;
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.result h3 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.step {
+  text-align: center;
+  flex: 1;
+  position: relative;
+}
+
+.step span {
+  display: inline-block;
+  background: #ccc;
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 50%;
+  margin-bottom: 8px;
+}
+
+.step.completed span {
+  background: #44bd32;
+}
+
+.step.active span {
+  background: #0097e6;
+}
+
+.step p {
+  font-size: 14px;
+}
+
+
+.details {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+  font-size: 15px;
+}
+
+footer {
+  background: #0a3d62;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}

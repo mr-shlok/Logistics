@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track & Trace | FastTrack Logistics</title>
+  <link rel="stylesheet" href="track.css">
+</head>
+<body>
+
+  <header>
+    <h1>ROUTEX LOGISTICS</h1>
+  </header>
+
+  <section class="track-section">
+    <h2>Track & Trace Shipment</h2>
+    <p>Enter your tracking number to see shipment status</p>
+
+    <div class="track-box">
+      <input type="text" placeholder="Enter Tracking Number">
+      <button>Track</button>
+    </div>
+  </section>
+
+  <section class="result">
+    <h3>Shipment Status</h3>
+
+    <div class="status">
+      <div class="step completed">
+        <span>✓</span>
+        <p>Order Confirmed</p>
+      </div>
+      <div class="step completed">
+        <span>✓</span>
+        <p>Dispatched</p>
+      </div>
+      <div class="step active">
+        <span>🚚</span>
+        <p>In Transit</p>
+      </div>
+      <div class="step">
+        <span>📦</span>
+        <p>Delivered</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
